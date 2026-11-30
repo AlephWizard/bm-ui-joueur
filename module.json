@@ -2,7 +2,7 @@
   "id": "bm-ui-joueur",
   "title": "bm-ui-joueur",
   "description": "Module Foundry dedie aux ajustements d'interface joueur (Best UI Joueur).",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -29,7 +29,7 @@
         "type": "system",
         "compatibility": {
           "minimum": "0.14.0",
-          "verified": "0.15.0"
+          "verified": "0.16.0"
         }
       }
     ]
